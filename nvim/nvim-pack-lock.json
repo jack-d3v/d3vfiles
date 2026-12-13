@@ -47,6 +47,10 @@
     "onedarkpro.nvim": {
       "rev": "24c806cb85c1f84d9faaff457cf7aa87c685a070",
       "src": "https://github.com/olimorris/onedarkpro.nvim"
+    },
+    "overseer.nvim": {
+      "rev": "7ce566643eab52317c8444ccb99e812da0f85b20",
+      "src": "https://github.com/stevearc/overseer.nvim"
     }
   }
 }
