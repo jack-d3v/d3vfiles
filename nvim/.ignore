@@ -3,5 +3,5 @@
 init.lua
 lua/**/*.lua
 ftplugin/*.lua
-plugin/*.lua
+plugin/**/*.lua
 flsproject.lua

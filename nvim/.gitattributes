@@ -3,5 +3,5 @@
 init.lua       linguist-generated -diff
 lua/**/*.lua   linguist-generated -diff
 ftplugin/*.lua linguist-generated -diff
-plugin/*.lua   linguist-generated -diff
+plugin/**/*.lua linguist-generated -diff
 flsproject.lua linguist-generated -diff
