@@ -1,0 +1,17 @@
+[tools."http:fennel-ls"]
+version = "0.2.4"
+url = "https://git.sr.ht/~xerool/fennel-ls/archive/{{ version }}.tar.gz"
+strip_components = 1
+bin_path = "bin"
+postinstall = """
+cd "$MISE_TOOL_INSTALL_PATH" && make && mkdir -p bin && cp fennel-ls bin/
+mkdir -p ~/.local/share/fennel-ls/docsets
+curl -fsSL -o ~/.local/share/fennel-ls/docsets/nvim.lua https://git.sr.ht/~micampe/fennel-ls-nvim-docs/blob/main/nvim.lua
+"""
+
+[tools."http:fnlfmt"]
+version = "0.4.0"
+url = "https://git.sr.ht/~technomancy/fnlfmt/archive/{{ version }}.tar.gz"
+strip_components = 1
+bin_path = "bin"
+postinstall = 'cd "$MISE_TOOL_INSTALL_PATH" && make && mkdir -p bin && cp fnlfmt bin/'
