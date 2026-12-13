@@ -9,4 +9,4 @@
 (nmap! "<leader>w" "<CMD>write<CR>" "Save current buffer")
 (nmap! "<leader>q" "<CMD>quit<CR>" "Quit all saved buffers")
 (nmap! "<leader>s" "<CMD>source<CR>" "Source current buffer")
-(nmap! "<leader>r" "<CMD>restart<CR>" "Source current buffer")
+(nmap! "<leader>R" "<CMD>restart<CR>" "Restart neovim")

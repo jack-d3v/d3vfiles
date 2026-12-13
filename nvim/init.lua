@@ -5,4 +5,4 @@ vim.g.mapleader = " "
 vim.keymap.set("n", "<leader>w", "<CMD>write<CR>", {desc = "Save current buffer"})
 vim.keymap.set("n", "<leader>q", "<CMD>quit<CR>", {desc = "Quit all saved buffers"})
 vim.keymap.set("n", "<leader>s", "<CMD>source<CR>", {desc = "Source current buffer"})
-return vim.keymap.set("n", "<leader>r", "<CMD>restart<CR>", {desc = "Source current buffer"})
+return vim.keymap.set("n", "<leader>R", "<CMD>restart<CR>", {desc = "Restart neovim"})
