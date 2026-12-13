@@ -1,0 +1,6 @@
+[tasks.link]
+description = "Symlink dotfiles into ~/.config"
+run = [
+  "ln -sfn {{config_root}}/nvim ~/.config/nvim",
+  "ln -sfn {{config_root}}/mise ~/.config/mise",
+]
