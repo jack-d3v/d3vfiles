@@ -1,6 +1,9 @@
 ;; Key prefixes usable in any map!/nmap! key, like <leader>:
 ;; "<find>f" → "<leader>ff". Expanded at compile time.
-(local prefixes {:find "<leader>f" :toggle "<leader>t" :git "<leader>g"})
+(local prefixes {:find "<leader>f"
+                 :toggle "<leader>t"
+                 :git "<leader>g"
+                 :run "<leader>r"})
 
 (fn expand-keys [keys]
   "Replace <name> with its prefix; other <...> like <CR> are left alone."
