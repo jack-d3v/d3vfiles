@@ -1,12 +1,22 @@
+;; Key prefixes usable in any map!/nmap! key, like <leader>:
+;; "<find>f" → "<leader>ff". Expanded at compile time.
+(local prefixes {:find "<leader>f" :toggle "<leader>t" :git "<leader>g"})
+
+(fn expand-keys [keys]
+  "Replace <name> with its prefix; other <...> like <CR> are left alone."
+  (if (= (type keys) :string)
+      (pick-values 1 (keys:gsub "<(%w+)>" #(. prefixes $1)))
+      keys))
+
 (fn map! [mode keys action desc]
   "Keymap. `action` can be a string, a function, or plain code to run,
   e.g. (map! :n :<leader>o (oil.open) \"Open parent directory\")."
   (let [action (if (list? action) `(fn [] ,action) action)]
-    `(vim.keymap.set ,mode ,keys ,action {:desc ,desc})))
+    `(vim.keymap.set ,mode ,(expand-keys keys) ,action {:desc ,desc})))
 
 (fn nmap! [keys action desc]
   (let [action (if (list? action) `(fn [] ,action) action)]
-    `(vim.keymap.set ,:n ,keys ,action {:desc ,desc})))
+    `(vim.keymap.set ,:n ,(expand-keys keys) ,action {:desc ,desc})))
 
 (fn wait! [task ?timeout]
   "Block until an async task finishes (at most `?timeout` ms, default 5 min),
