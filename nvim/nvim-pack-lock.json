@@ -12,6 +12,14 @@
       "rev": "e3514c607261a5cf289294ae14e6b759b9bfbec5",
       "src": "https://github.com/BirdeeHub/lze"
     },
+    "mini.icons": {
+      "rev": "5d58117d176c133f4cb5585ec8cb3450881c89a0",
+      "src": "https://github.com/nvim-mini/mini.icons"
+    },
+    "mini.pick": {
+      "rev": "da1e0a2ffc88e25a69261624668f11b48268146b",
+      "src": "https://github.com/nvim-mini/mini.pick.git"
+    },
     "nfnl": {
       "rev": "7a4ba217167fee57e9bf175405636ced49aa9f83",
       "src": "https://github.com/Olical/nfnl"
