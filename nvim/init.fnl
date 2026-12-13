@@ -5,7 +5,6 @@
 
 (set vim.g.mapleader " ")
 
-
 (import-macros {: nmap!} :macros)
 (nmap! "<leader>w" "<CMD>write<CR>" "Save current buffer")
 (nmap! "<leader>q" "<CMD>quit<CR>" "Quit all saved buffers")
