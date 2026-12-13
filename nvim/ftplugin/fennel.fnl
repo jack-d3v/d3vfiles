@@ -2,7 +2,7 @@
 
 ;; formatting
 (local conform (require :conform))
-(conform.setup {:format_on_save {}})
+(set conform.formatters_by_ft.fennel [:fnlfmt])
 
 ;; syntax highlighting
 (import-macros {: wait!} :macros)
