@@ -1,3 +1,6 @@
 [tools]
-lazygit = "latest"
 neovim = "0.12.6"
+lazygit = "latest"
+starship = "latest"
+zoxide = "latest"
+ripgrep = "latest"
