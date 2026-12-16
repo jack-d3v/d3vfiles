@@ -3,6 +3,7 @@
 ;; formatting
 (local conform (require :conform))
 (set conform.formatters_by_ft.fennel [:fnlfmt])
+(set vim.b.format_on_save true)
 
 ;; syntax highlighting
 (import-macros {: wait!} :macros)
