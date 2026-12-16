@@ -1,0 +1,62 @@
+palette = "onedark"
+add_newline = true
+
+# Line 1: folder  branch + status  slow-command timer
+# Line 2: the arrow you type after (green = last command OK, red = it failed)
+format = """
+$directory\
+$git_branch\
+$git_state\
+$git_status\
+$cmd_duration\
+$line_break\
+$character"""
+
+[directory]
+style = "folder"
+truncation_length = 3        # show at most 3 folders
+truncate_to_repo = true      # inside a repo, start from the repo root
+read_only = " 󰌾"
+
+[git_branch]                 # branch icon + name
+style = "branch"
+format = "[ $branch]($style) "
+
+[git_state]                  # shows REBASING 2/5, MERGING, etc.
+style = "bold git_state"
+
+[git_status]                 # like git diff: +added  -deleted  ~changed  ?new file
+style = "git_status"
+format = "([$all_status$ahead_behind]($style))"
+staged = "[+${count}](added) "             # green: staged, ready to commit
+deleted = "[-${count}](deleted) "          # red: deleted
+modified = "[~${count}](modified) "        # orange: changed, not staged
+renamed = "[»${count}](modified) "         # orange: renamed
+untracked = "[?${count}](untracked) "      # blue: new, not tracked yet
+conflicted = "[ ${count}](deleted) "  # red warning: merge conflict
+stashed = " ${count} "                # box: stashed changes
+ahead = " ${count} "                  # cloud up: commits to push
+behind = " ${count} "                 # cloud down: commits to pull
+diverged = " ${ahead_count}  ${behind_count} "
+
+[cmd_duration]               # only when a command took 2s or more
+min_time = 2000
+style = "duration"
+format = "took [$duration]($style) "
+
+[character]
+success_symbol = "[❯](bold ok)"
+error_symbol = "[❯](bold error)"
+
+[palettes.onedark]           # muted, matches Neovim's onedarkpro
+folder = "#7f848e"           # comment grey: background detail
+branch = "#e5c07b"           # yellow
+git_status = "#61afef"       # blue
+git_state = "#d19a66"        # orange
+duration = "#d19a66"         # orange
+ok = "#98c379"               # green
+error = "#e06c75"            # red
+added = "#98c379"            # green
+deleted = "#e06c75"          # red
+modified = "#d19a66"         # orange
+untracked = "#61afef"        # blue

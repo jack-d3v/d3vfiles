@@ -1,6 +1,9 @@
 [tasks.link]
-description = "Symlink dotfiles into ~/.config"
+description = "Symlink dotfiles into ~/.config and ~"
 run = [
   "ln -sfn {{config_root}}/nvim ~/.config/nvim",
   "ln -sfn {{config_root}}/mise ~/.config/mise",
+  "ln -sfn {{config_root}}/starship/starship.toml ~/.config/starship.toml",
+  "ln -sfn {{config_root}}/bash/.bashrc ~/.bashrc",
+  "ln -sfn {{config_root}}/bash/.bash_aliases ~/.bash_aliases",
 ]
