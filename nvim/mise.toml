@@ -1,6 +1,8 @@
 [tools]
 lua = "5.4"
 tree-sitter = "0.27.3"
+"go:golang.org/x/tools/gopls" = "latest"
+"go:github.com/nametake/golangci-lint-langserver" = "latest"
 
 [tools."http:fennel-ls"]
 version = "0.2.4"
