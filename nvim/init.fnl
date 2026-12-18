@@ -12,3 +12,5 @@
 (nmap! "<leader>q" "<CMD>quit<CR>" "Quit all saved buffers")
 (nmap! "<leader>s" "<CMD>source<CR>" "Source current buffer")
 (nmap! "<leader>R" "<CMD>restart<CR>" "Restart neovim")
+(nmap! "<toggle>n" (set vim.wo.number (not vim.wo.number))
+       "Toggle line numbers")
