@@ -9,6 +9,13 @@
 
 (set vim.ui.select pick.ui_select)
 
-(import-macros {: nmap!} :macros)
+(fn grep-selection []
+  (let [[text] (vim.fn.getregion (vim.fn.getpos :v) (vim.fn.getpos ".")
+                                 {:type (vim.fn.mode)})]
+    (vim.cmd.normal {:args ["\27"] :bang true})
+    (pick.builtin.grep {:pattern text :method :plain})))
+
+(import-macros {: nmap! : map!} :macros)
 (nmap! "<find>f" "<CMD>Pick files<CR>" "Find files")
 (nmap! "<find>g" "<CMD>Pick grep_live<CR>" "Grep project")
+(map! :x "<find>g" (grep-selection) "Grep project for the selection")
