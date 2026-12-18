@@ -23,6 +23,8 @@ has mise   && eval "$(mise activate bash)"
 has zoxide && eval "$(zoxide init bash)"
 has starship && eval "$(starship init bash)"
 
+export EDITOR=nvim VISUAL=nvim
+
 # --- other bash files ---------------------------------------------------------
 if [ -f "$HOME/.bash_aliases" ]; then . "$HOME/.bash_aliases"; fi
 if [ -f "$HOME/.bashrc.local" ]; then . "$HOME/.bashrc.local"; fi
