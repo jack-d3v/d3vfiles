@@ -10,4 +10,5 @@ for _, colour in ipairs({"Red", "Green", "Yellow", "Blue", "Purple", "Aqua", "Or
   overrides[("Gruvbox" .. colour .. "Sign")] = {bg = bg}
 end
 gruvbox.setup({overrides = overrides})
+vim.o.background = "dark"
 return vim.cmd.colorscheme("gruvbox")

@@ -24,6 +24,7 @@ has zoxide && eval "$(zoxide init bash)"
 has starship && eval "$(starship init bash)"
 
 export EDITOR=nvim VISUAL=nvim
+export NVIM_NOTTYFAST=1
 
 # --- other bash files ---------------------------------------------------------
 if [ -f "$HOME/.bash_aliases" ]; then . "$HOME/.bash_aliases"; fi
