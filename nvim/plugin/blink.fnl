@@ -43,7 +43,7 @@
               :completion {:menu {:auto_show false}
                            :ghost_text {:enabled true}
                            :documentation {:auto_show false}}
-              :signature {:enabled false}
+              :signature {:enabled true}
               :fuzzy {:sorts [:exact :score :sort_text]}
               :sources {:default sources
                         :providers {:lsp {:transform_items drop-snippet-keywords}

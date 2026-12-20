@@ -49,4 +49,4 @@ local function sources()
   end
 end
 local blink = require("blink.cmp")
-return blink.setup({keymap = {preset = "default", ["<C-space>"] = {toggle_menu}, ["<Tab>"] = {"select_and_accept", "snippet_forward", "fallback"}, ["<S-Tab>"] = {"snippet_backward", "fallback"}}, completion = {menu = {auto_show = false}, ghost_text = {enabled = true}, documentation = {auto_show = false}}, signature = {enabled = false}, fuzzy = {sorts = {"exact", "score", "sort_text"}}, sources = {default = sources, providers = {lsp = {transform_items = drop_snippet_keywords}, snippets = {score_offset = -3, opts = {global_snippets = {}}}}}})
+return blink.setup({keymap = {preset = "default", ["<C-space>"] = {toggle_menu}, ["<Tab>"] = {"select_and_accept", "snippet_forward", "fallback"}, ["<S-Tab>"] = {"snippet_backward", "fallback"}}, completion = {menu = {auto_show = false}, ghost_text = {enabled = true}, documentation = {auto_show = false}}, signature = {enabled = true}, fuzzy = {sorts = {"exact", "score", "sort_text"}}, sources = {default = sources, providers = {lsp = {transform_items = drop_snippet_keywords}, snippets = {score_offset = -3, opts = {global_snippets = {}}}}}})
