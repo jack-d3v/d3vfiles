@@ -1,4 +1,4 @@
-(vim.lsp.config :gopls {:settings {:gopls {:usePlaceholders true}}})
+(vim.lsp.config :gopls {:settings {:gopls {:usePlaceholders false}}})
 (vim.lsp.enable :gopls)
 
 (when (= 1 (vim.fn.executable :golangci-lint))
